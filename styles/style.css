@@ -138,6 +138,9 @@
   font-size: 14px;
   cursor: pointer;
   transition: box-shadow 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
 }
 
 .like-icon.is-liked {
@@ -158,4 +161,17 @@
 
 .card__like-button:focus-visible {
   box-shadow: 2px 2px 0 black;
+}
+
+.card__like-button::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: black;
+  transform: translateX(-100%);
+  transition: transform 0.5s ease-in-out;
+}
+
+.card__like-button:hover::before {
+  transform: translateX(0);
 }
