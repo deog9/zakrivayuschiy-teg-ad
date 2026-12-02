@@ -47,9 +47,32 @@
                 viewBox="0 0 39 36"
                 aria-hidden="true"
               >
+                <g class="heart">
+                  <path
+                          class="contour"
+                          fill-rule="evenodd"
+                          d="M9 6H18V9H21V6H30V9H33V18H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V18H6V9H9ZM9 9H18V12H21V9H30V18H27V21H24V24H21V27H18V24H15V21H12V18H9Z"
+                          fill="var(--contour-color)"
+                  />
+
+                  <path
+                          class="main-body"
+                          fill-rule="evenodd"
+                          d="M9 9H18V12H21V9H30V18H27V21H24V24H21V27H18V24H15V21H12V18H9ZM12 12H15V15H18V18H21V15H24V12H27V18H24V21H21V24H18V21H15V18H12Z"
+                          fill="transparent"
+                  />
+
+                  <path
+                          class="core"
+                          d="M12 12H15V15H18V18H21V15H24V12H27V18H24V21H21V24H18V21H15V18H12Z"
+                          fill="transparent"
+                  />
+                </g>
+
                 <path
-                        d="M9 6 H15 V9 H18 V12 H21 V9 H24 V6 H30 V9 H33 V18 H30 V21 H27 V24 H24 V27 H21 V30 H18 V27 H15 V24 H12 V21 H9 V18 H6 V9 H9 Z"
-                        fill="currentColor"
+                        class="sparks"
+                        d="M9 0H12V3H9Z M27 0H30V3H27ZM0 13H3V16H0Z M36 13H39V16H36ZM9 27H12V30H9Z M27 27H30V30H27ZM18 33H21V36H18Z"
+                        fill="var(--animation-fill-color)"
                 />
               </svg>
             </button>

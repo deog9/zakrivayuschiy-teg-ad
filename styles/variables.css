@@ -24,4 +24,7 @@
 
     --content-width: clamp(375px, 50vw, 700px);
     --label-stroke-color: white;
+    --button-text-color: white;
+    --contour-color: black;
+    --animation-fill-color: red;
 }

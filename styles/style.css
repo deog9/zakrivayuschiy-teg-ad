@@ -143,10 +143,6 @@
   isolation: isolate;
 }
 
-.like-icon.is-liked {
-  color: red;
-}
-
 .card__icon-button:focus {
   outline: none;
 }
@@ -175,3 +171,11 @@
 .card__like-button:hover::before {
   transform: translateX(0);
 }
+
+.button__text {
+  position: relative;
+  z-index: 1;
+  color: var(--button-text-color);
+  mix-blend-mode: difference;
+}
+
