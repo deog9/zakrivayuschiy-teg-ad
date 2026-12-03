@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Закрывающий тег</title>
+    <link rel="icon" href="./svg/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="./fonts/fonts.css" />
     <link rel="stylesheet" href="./styles/variables.css" />
     <link rel="stylesheet" href="./styles/globals.css" />
@@ -567,7 +568,7 @@
 
     </main>
 
-    <dialog class="save-dialog" id="save-dialog">
+    <dialog class="save-dialog" id="save-dialog" aria-labelledby="save-dialog-title">
       <div class="save-dialog__content">
         <svg
                 class="save-dialog__icon"
@@ -579,7 +580,7 @@
           <use href="./svg/floppy.svg#floppy"></use>
         </svg>
 
-        <p>Вставьте дискету, чтобы продолжить</p>
+        <p id="save-dialog-title">Вставьте дискету, чтобы продолжить</p>
       </div>
 
       <form method="dialog">
