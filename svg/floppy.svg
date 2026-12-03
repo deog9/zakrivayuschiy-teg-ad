@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+    <symbol id="floppy" viewBox="0 0 24 24">
+        <path
+                d="M1 1H18L23 6V23H1Z
+         M5 1V9H17V1
+         M13 3V7
+         M5 23V13H19V23"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+        />
+    </symbol>
+</svg>
