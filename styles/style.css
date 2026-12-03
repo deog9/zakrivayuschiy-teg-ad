@@ -277,3 +277,26 @@
 .save-dialog::backdrop {
   background-color: rgb(0 0 0 / 75%);
 }
+
+@media (max-width: 375px) {
+  .header__logo {
+    font-size: clamp(40px, 13vw, 49px);
+  }
+
+  .save-button {
+    flex-direction: column;
+  }
+
+  .save-button__icon {
+    inline-size: 28px;
+    block-size: 28px;
+  }
+
+  .card__label {
+    inset-inline-end: 11px;
+  }
+
+  .save-dialog {
+    padding-inline: 25px;
+  }
+}
